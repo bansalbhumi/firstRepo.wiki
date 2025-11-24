@@ -11,3 +11,6 @@ Welcome to the firstRepo wiki!
 
 Run the application:
    python app.py
+
+
+Only for educational usage
